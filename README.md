@@ -318,6 +318,7 @@ First, find it.
     * [DataCite](https://search.datacite.org)
     * [OpenAIRE](https://explore.openaire.eu/search/find)
     * [Google Dataset Search](https://datasetsearch.research.google.com)
+    * [AI Science Tracker](https://aisciencetracker.org/dataset.html) for AI-enabled scientific discoveries (CC BY 4.0 data with DOI, JSON API)
 * Check the links in data papers:
     * [Data Journals Dashboard](https://ub-mannheim.github.io/data-journals-dashboard/) by UB Mannheim
     * list of data journals at [Forschungsdaten.org](https://www.forschungsdaten.org/index.php/Data_Journals)
