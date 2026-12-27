@@ -367,6 +367,7 @@ Methods of collecting data:
 #### Data documentation
 
 * [Making a research project understandable - Guide for data documentation (2018)](https://doi.org/10.5281/zenodo.1914401) by Siiri Fuchs and Mari Elisa Kuusniemi is a compact guide for researchers on how to document research data.
+* [HuMeta profile](https://github.com/stemedplus/humeta-profile) is an open metadata application profile (CC BY-SA 4.0) for studies in the social sciences, humanities and education, building on DataCite, DDI and schema.org and reusing vocabularies such as TaDiRAH
 
 ##### Creating metadata
 
@@ -538,6 +539,7 @@ For restricted access data:
 * [TextGrid](https://textgrid.de/en/) is a virtual research environment for the humanities that is optimised for working with TEI-coded resources
 * [Awesome Digital Humanities](https://dh-tech.github.io/awesome-digital-humanities/) is a curated list of tools, resources, and services supporting the Digital Humanities
 * [DigEdTnT: Digital Edition Creation Pipelines: Tools and Transitions](https://digedtnt.github.io/) provides tool and workflow descriptions, workshops and online seminars on tools for annotating and publishing digital editions in the TEI format. The web pages include information on [FromThePage](https://digedtnt.github.io/fromthepage/), [Transkribus](https://digedtnt.github.io/transkribus/), [ediarum](https://digedtnt.github.io/ediarum/), [OpenRefine](https://digedtnt.github.io/openrefine/), [FairCopy](https://digedtnt.github.io/faircopy/), [ba[sic]](https://digedtnt.github.io/basic/), [TEI Publisher](https://digedtnt.github.io/teipublisher/) and [ediarum.Web](https://digedtnt.github.io/ediarumWEB/).
+* * [HuMeta Portal](https://humeta.streamlit.app/) by STEMEd+ is a free, open-source web app that guides researchers in education, the social sciences and the humanities through describing, registering and depositing a study, recording each step as structured metadata that exports to DataCite.
 
 ## Discipline-specific repositories
 
